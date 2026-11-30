@@ -1,0 +1,21 @@
+/* Emberfall — page chrome. One job: centre the canvas on a dark page. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #10160e; height: 100%; overflow: hidden; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #e8f5e0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main { padding: 0; text-align: center; }
+canvas {
+  display: block;
+  margin: 0 auto;
+  border: 3px solid #3a4a30;
+  border-radius: 10px;
+  background: #0d1526;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+}
+.hint { margin: 12px 0 0; font-size: 14px; color: #b8c9b0; }
